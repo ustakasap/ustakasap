@@ -1,4 +1,4 @@
-## Hi there 👋
+## Ağızlarıyla konuşmayı bilmeyenler gerçek ustalardır.
 
 <!--
 **ustakasap/ustakasap** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
